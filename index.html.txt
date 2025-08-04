@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+    <!-- <script src="js/main.js" defer></script> -->
+<link rel="stylesheet" href="style.css">
+
+   
+</head>
+<body>
+    
+
+            
+            
+            <div class=" corpo-formulario">
+                <div class=" titulo"><h1>Formulário de Torcedor</h1></div>
+            <form action="index.html" method="post">
+                <!-- Nome -->
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required><br>
+        
+                <!-- Idade -->
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" name="idade" required><br>
+        
+                <!-- Celular com DDD -->
+                <label for="celular">Celular (com DDD):</label>
+                <input type="tel" id="celular" name="celular"  placeholder="(XX) XXXXX-XXXX" required><br>
+                 
+                <!--Celular 2  -->
+                <label for="celular2">Celular 2 (com DDD):</label> 
+                <input type="text" min-lenght="11" maxlength="12" id="celular2" name="celular2" placeholder="(XX) XXXXX-XXXX"><br>
+                <hr>
+
+
+                <!-- Time de Coração -->
+                <label for="time">Time de Coração:</label>
+                <input type="text" id="time" name="time" required><br>
+        
+                <!-- Sócio Torcedor -->
+                <label for="socio">É sócio torcedor?</label>
+                <select id="socio" name="socio" required>
+                    <option value="sim">Sim</option>
+                    <option value="nao">Não</option>
+                </select><br>
+        
+                <!-- Aceita receber SMS -->
+                <label for="sms">Aceita receber SMS de notícias sobre seu time?</label>
+                <input type="checkbox" id="sms" name="sms"><br>
+        
+                <!-- Frequência no estádio -->
+                <label for="frequencia">Com que frequência frequenta o estádio?</label><br>
+                <input type="radio" id="frequencia1" name="frequencia" value="1vez" required>
+                <label for="frequencia1">1 vez por mês</label><br>
+                <input type="radio" id="frequencia2" name="frequencia" value="3vezes">
+                <label for="frequencia2">3 vezes por mês</label><br>
+                <input type="radio" id="frequencia3" name="frequencia" value="mais3vezes">
+                <label for="frequencia3">Mais de 3 vezes</label><br>
+        
+                <!-- Botão de envio -->
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+        </body>
+        </html>
+    </form>
+</body>
+</html>
